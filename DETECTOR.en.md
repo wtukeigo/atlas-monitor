@@ -1,0 +1,11 @@
+# The simplified Run 2 detector
+
+[日本語](DETECTOR.md)
+
+The beam runs along z in a right-handed frame. Lengths are in m. φ is measured from +x toward +y in radians, and η = −ln tan(θ/2). 3D is an orthographic projection. R–φ is the cross-section at z = 0, or the +z side when only endcaps are shown. R–Z uses the radius with the sign of y, so a track crossing y = 0 may look broken. The exploded view shifts radii and some z positions. Click a layer name for its dimensions.
+
+- Layout, magnets and design performance follow the [ATLAS detector pages](https://atlas.cern/Discover/Detector) and the [ATLAS detector paper, JINST 3 S08003](https://doi.org/10.1088/1748-0221/3/08/S08003). The IBL and inner layers of Run 2 follow Table 1 of the [inner detector alignment report](https://cds.cern.ch/record/2213441/files/ATL-INDET-PROC-2016-003.pdf). ITk and the New Small Wheel are not included.
+- From the beam pipe outward: IBL (33.5 mm), three Pixel layers, four SCT layers, TRT, solenoid. Displayed thicknesses, disk radii, boundaries between PS and EM1–3, Tile modules, outer stations and the rectangular toroid coils are approximate. Material, supports, services, single cells and straws are not reproduced. Resolutions are design values or typical figures.
+- An arrow from the origin shows only the direction of a reconstructed momentum. Its length depends on the particle type; the tip is not a measured point. MET is a dashed arrow, 10 GeV per meter, at most 10 m. The cone of a jet marks radius R in η–φ. η–φ adds the square root of pT to the dot size and Lego uses it as height, scaled to the largest object without MET. Neither shows measured cells.
+- Only PHYSLITE tracks are drawn as helices, from (−d₀ sinφ, d₀ cosφ, z₀ + vz) in a uniform field of 2 T along +z: Δφ = −0.2998 q B s / pT and Δz = s sinh η for transverse arc length s, up to r = 1.1 m, |z| = 2.8 m and s = 4 m. Measured points, energy loss and the toroid field are not included.
+- Masses come from the sum of the selected four-momenta. MET and tracks without E cannot be included. A tiny negative value from rounding (|m²| ≤ 10⁻⁶ E²) is set to zero. mT assumes one selected object and a massless invisible system. HT is the sum of the pT of the displayed jets.

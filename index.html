@@ -1,0 +1,33 @@
+<!doctype html><html lang="en" data-app="atlas"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS Monitor</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="learn.css"><link rel="stylesheet" href="lesson.css">
+<header><strong><svg viewBox="0 0 40 40" width="35" fill="none" stroke="currentColor" stroke-width="2"><circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="11"/><path d="M4 32L20 20L38 13M20 20L17 2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg> ATLAS <span>Monitor</span></strong>
+<button id="gallery" data-i18n="samples"></button>
+<button onclick="openFiles()" data-i18n="open"></button><button id="study" data-i18n="study"></button>
+<button id="challenge" data-i18n="challenge"></button><span class="grow"></span><small data-i18n="model"></small><button id="lessonButton" data-i18n="lesson.button"></button><div data-language></div><button id="help" onclick="el('guide').showModal()" data-i18n-attr="title:help aria-label:help">?</button></header>
+<nav><button id="prev" data-i18n-attr="title:prev aria-label:prev">‹</button><select id="events" data-i18n-attr="aria-label:event.choose"></select><button id="next" data-i18n-attr="title:next aria-label:next">›</button><b id="kind"></b><span id="meta"></span><span class="grow"></span><button id="reset" data-i18n="reset"></button></nav>
+<main>
+<aside>
+<div id="learnBox" hidden></div><section><h3 data-i18n="detector"></h3>
+<div class="row"><select id="part" data-i18n-attr="aria-label:part"><option data-i18n="part.all"></option><option data-i18n="part.barrel"></option><option data-i18n="part.endcap"></option></select><select id="cut" data-i18n-attr="aria-label:cut"><option data-i18n="cut.wedge"></option><option data-i18n="cut.full"></option><option data-i18n="cut.half"></option><option data-i18n="cut.rz"></option></select></div>
+<label><span data-i18n="peel"></span><input id="peel" type="range" min="0" max="9" value="0"></label>
+<label><span data-i18n="explode"></span><input id="explode" type="range" min="0" max="100" value="0"></label>
+<div id="layers"></div><div class="row"><button id="all" data-i18n="layers.all"></button><button id="inner" data-i18n="layers.inner"></button><button id="em" data-i18n="layers.em"></button><button id="none" data-i18n="layers.none"></button></div></section>
+<section><label><input id="objects" type="checkbox" checked><span data-i18n="showParticles"></span></label><label><input id="pile" type="checkbox" checked><span data-i18n="pileup"></span></label><label><input id="fine" type="checkbox"><span data-i18n="fine"></span></label></section>
+</aside>
+<article><div class="row tools"><div id="views"></div><select id="split" data-i18n-attr="aria-label:split"><option data-i18n="split.single"></option><option data-i18n="split.3dphi"></option><option data-i18n="split.3dz"></option><option data-i18n="split.phiz"></option><option data-i18n="split.inner"></option><option data-i18n="split.events"></option><option data-i18n="split.truth"></option></select><select id="other" data-i18n-attr="aria-label:event.choose" hidden></select></div>
+<div id="stage"></div>
+<div class="row tools"><button id="home" data-i18n="home"></button><button id="minus" data-i18n-attr="title:zoom.out aria-label:zoom.out">−</button><button id="plus" data-i18n-attr="title:zoom.in aria-label:zoom.in">+</button><button id="pan" data-i18n="pan"></button><small data-i18n="drag"></small></div>
+<div id="legend"></div><div id="playback" hidden></div></article>
+<aside id="right"><section id="question" hidden></section><section id="inspect"></section><div id="profiles" hidden></div><section id="analysis"></section><section id="info"></section></aside></main>
+<dialog id="guide"><button onclick="this.parentNode.close()" style="float:right" data-i18n="close"></button><h2 data-i18n="guide.title"></h2>
+<p data-i18n="guide.pick"></p>
+<p data-i18n="guide.layers"></p>
+<p data-i18n="guide.axes"></p>
+<p data-i18n="guide.kinds"></p>
+<p data-i18n="guide.more"></p>
+<p data-i18n="guide.credit"></p>
+</dialog>
+<script src="i18n.js"></script><script src="strings.js"></script><script src="lesson.js"></script>
+<script src="geometry.js"></script><script src="physics.js"></script><script src="samples.js"></script><script src="files.js"></script><script src="learn.js"></script><script src="render.js"></script><script src="app.js"></script>
+</html>
