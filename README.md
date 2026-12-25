@@ -75,7 +75,7 @@ bash build.sh        # writes dist/atlas-monitor.zip
 
 `strings.js` holds the text in both languages, one key per pair.
 
-Part of [hep-tools](https://github.com/wtukeigo/hep-tools), three small apps for learning particle physics.
+Part of [hep-tools](https://github.com/wtukeigo/hep-tools), small apps for particle physics.
 
 ## License
 
